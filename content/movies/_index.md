@@ -5,11 +5,13 @@ title = "Movies"
 
 ## \#\# 2026
 
-### [Festa in Famiglia](www.imdb.com/it/title/tt37727461/) &middot; `nov, 22nd`
+### [La grazia](www.imdb.com/it/title/tt34886821/) &middot; `nov, 30th`
 
-### [Latte](www.imdb.com/it/title/tt38279069/) &middot; `nov, 22nd`
+### [Festa in Famiglia](www.imdb.com/it/title/tt37727461/) &middot; `nov, 22nd` 🎥
 
-### [Olive](www.imdb.com/it/title/tt46657235/) &middot; `nov, 22nd`
+### [Latte](www.imdb.com/it/title/tt38279069/) &middot; `nov, 22nd` 🎥
+
+### [Olive](www.imdb.com/it/title/tt46657235/) &middot; `nov, 22nd` 🎥
 
 ### [Toy Story](www.imdb.com/it/title/tt0114709/) &middot; `nov, 21th`
 
