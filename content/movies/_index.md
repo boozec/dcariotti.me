@@ -5,6 +5,8 @@ title = "Movies"
 
 ## \#\# 2026
 
+### [Scary Movie](www.imdb.com/it/title/tt32093575/) &middot; `dec, 5th`
+
 ### [La grazia](www.imdb.com/it/title/tt34886821/) &middot; `nov, 30th`
 
 ### [Festa in Famiglia](www.imdb.com/it/title/tt37727461/) &middot; `nov, 22nd` 🎥
