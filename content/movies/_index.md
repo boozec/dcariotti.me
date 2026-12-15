@@ -5,6 +5,48 @@ title = "Movies"
 
 ## \#\# 2026
 
+### [La grazia](www.imdb.com/it/title/tt34886821/) &middot; `nov, 30th`
+
+### [Festa in Famiglia](www.imdb.com/it/title/tt37727461/) &middot; `nov, 22nd` 🎥
+
+### [Latte](www.imdb.com/it/title/tt38279069/) &middot; `nov, 22nd` 🎥
+
+### [Olive](www.imdb.com/it/title/tt46657235/) &middot; `nov, 22nd` 🎥
+
+### [Toy Story](www.imdb.com/it/title/tt0114709/) &middot; `nov, 21th`
+
+### [Wild Horse Nine](www.imdb.com/it/title/tt15799564/) &middot; `nov, 14th` 🎥
+
+### [L'estranea](www.imdb.com/it/title/tt23411728/) &middot; `nov, 8th` 🎥
+
+### [The Batman](www.imdb.com/it/title/tt1877830/) &middot; `nov, 7th`
+
+### [The Banshees of Inisherin](www.imdb.com/it/title/tt11813216/) &middot; `nov, 2nd`
+
+### [Kneecap](www.imdb.com/it/title/tt27367464/) &middot; `nov, 1st`
+
+### [Cars](www.imdb.com/it/title/tt0317219/) &middot; `oct, 25th`
+
+### [Primetime](www.imdb.com/it/title/tt34206385/) &middot; `oct, 17th` 🎥
+
+### [The Damned United](www.imdb.com/it/title/tt1226271/) &middot; `oct, 11th`
+
+### [The Social Reckoning](www.imdb.com/it/title/tt37510326/) &middot; `oct, 10th` 🎥
+
+### [Digger](www.imdb.com/it/title/tt31450459/) &middot; `oct, 7th` 🎥
+
+### [The Invite](www.imdb.com/it/title/tt14173636/) &middot; `sep, 26th` 🎥
+
+### [Serpenti](www.imdb.com/it/title/tt38574284/) &middot; `sep, 25th` 🎥
+
+### [The Fast and the Furious: Tokyo Drift](www.imdb.com/it/title/tt0463985/) &middot; `sep, 1st`
+
+### [Friends with Benefits](www.imdb.com/it/title/tt1632708/) &middot; `aug, 30th`
+
+### [Il Ciclone](www.imdb.com/it/title/tt0115899/) &middot; `aug, 12th`
+
+### [The Odyssey](www.imdb.com/it/title/tt33764258/) &middot; `aug, 1st` 🎥
+
 ### [It's Complicated](www.imdb.com/it/title/tt1230414/) &middot; `jun, 22th`
 
 ### [The Art of Racing in the Rain](www.imdb.com/it/title/tt1478839/) &middot; `may, 25th`
