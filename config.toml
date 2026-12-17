@@ -5,7 +5,7 @@ generate_feeds = true
 feed_filenames = ["rss.xml"]
 
 [markdown.highlighting]
-theme = "gruvbox-dark"
+theme = "gruvbox-dark-hard"
 #render_emoji = true
 
 [extra]
