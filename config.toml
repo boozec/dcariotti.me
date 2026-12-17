@@ -6,8 +6,8 @@ feed_filenames = ["rss.xml"]
 
 [markdown]
 highlighting = true
-highlight_theme = "gruvbox-dark"
-render_emoji = true
+#highlight_theme = "gruvbox-dark"
+#render_emoji = true
 
 [extra]
 name = "Santo Cariotti"
