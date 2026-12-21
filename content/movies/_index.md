@@ -5,6 +5,10 @@ title = "Movies"
 
 ## \#\# 2026
 
+### [The Menu](www.imdb.com/it/title/tt9764362/) &middot; `dec, 20th`
+
+### [Heart of the Beast](www.imdb.com/it/title/tt7526136/) &middot; `dec, 20th`
+
 ### [Scary Movie](www.imdb.com/it/title/tt32093575/) &middot; `dec, 5th`
 
 ### [La grazia](www.imdb.com/it/title/tt34886821/) &middot; `nov, 30th`
