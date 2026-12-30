@@ -19,6 +19,8 @@ title = "Movies"
 
 ### [La grazia](www.imdb.com/it/title/tt34886821/) &middot; `nov, 30th`
 
+### [Family Feast](https://letterboxd.com/film/family-feast-2025/) &middot; `nov, 22nd`
+
 ### [Festa in Famiglia](www.imdb.com/it/title/tt37727461/) &middot; `nov, 22nd` 🎥
 
 ### [Latte](www.imdb.com/it/title/tt38279069/) &middot; `nov, 22nd` 🎥
